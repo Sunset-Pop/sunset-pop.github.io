@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sunset Pop Support</title>
+<meta name="description" content="Help and contact for the Sunset Pop game.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root {
+  --bg: #fff8f2; --fg: #2a1d3a; --muted: #6b5c78; --line: #f0dccd; --card: #ffffff; --accent: #d9486e; --band1: #ffb35c; --band2: #b25bd6; --mark: #fff1c2;
+  --display: Fredoka, "Arial Rounded MT Bold", system-ui, sans-serif; --body: Figtree, system-ui, -apple-system, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #1c1428; --fg: #f4ecff; --muted: #b9a9cc; --line: #3a2c4c; --card: #251b33; --accent: #ff7e9d; --mark: #4a3a1a; color-scheme: dark; } }
+:root[data-theme="dark"] { --bg: #1c1428; --fg: #f4ecff; --muted: #b9a9cc; --line: #3a2c4c; --card: #251b33; --accent: #ff7e9d; --mark: #4a3a1a; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 400 17px/1.6 var(--body); }
+.band { background: linear-gradient(120deg, var(--band1), #ff7a7a 50%, var(--band2)); color: #fff; padding-block: 40px 34px; }
+.band .in, main { max-width: 760px; margin: 0 auto; padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); }
+.band p { margin: 0 0 6px; font: 600 14px var(--display); letter-spacing: .08em; text-transform: uppercase; opacity: .9; }
+h1 { margin: 0; font: 700 clamp(32px, 6vw, 46px)/1.05 var(--display); }
+main { padding-block: 28px 64px; display: grid; gap: 26px; }
+h2 { margin: 0 0 10px; font: 600 24px/1.2 var(--display); }
+h3 { margin: 16px 0 4px; font: 600 18px/1.3 var(--display); }
+p { margin: 0 0 10px; max-width: 68ch; }
+a { color: var(--accent); }
+.contact { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px 20px; }
+.mail { font: 600 22px var(--display); user-select: all; }
+mark { background: var(--mark); color: inherit; padding: 0 3px; border-radius: 4px; }
+footer { color: var(--muted); font-size: 15px; border-top: 1px solid var(--line); padding-top: 18px; }
+</style>
+</head>
+<body>
+<div class="band"><div class="in"><p>Sunset Pop</p><h1>Help &amp; Support</h1></div></div>
+<main>
+  <section class="contact">
+    <h2>Contact us</h2>
+    <p>Found a bug, stuck on a level, or have an idea? Write to us, we usually reply within 2 working days.</p>
+    <p class="mail"><a href="mailto:sunsetpop.support@gmail.com">sunsetpop.support@gmail.com</a></p>
+    <p>Please tell us your phone model, the level number and what happened.</p>
+  </section>
+  <section>
+    <h2>Questions</h2>
+    <h3>How do I play?</h3>
+    <p>Bubbles float up. Drag a bubble onto another of the same colour to merge them, then bring merged bubbles to the top to score. Each level card shows its goal. Open the menu and tap "How to play" to see what each special bubble does.</p>
+    <h3>I'm stuck on a level.</h3>
+    <p>After a few tries the level gets a little easier by itself. You can also buy extra seconds, or tools like "No wind" and magnets in the Shop, with stars.</p>
+    <h3>Will I lose my progress?</h3>
+    <p>Your progress is saved on your phone. If you delete the game, it is lost. Online saves are planned for a future update.</p>
+    <h3>How do I change my name or avatar?</h3>
+    <p>Open the menu and tap the row with your name at the top.</p>
+    <h3>Does the game collect my data?</h3>
+    <p>Only anonymous game statistics and crash reports, to improve the levels. Read the <a href="privacy.html">privacy policy</a>.</p>
+  </section>
+  <footer>© 2026 Sunset Pop · <a href="privacy.html">Privacy Policy</a></footer>
+</main>
+</body>
+</html>
