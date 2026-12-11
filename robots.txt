@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sunset-pop.github.io/sitemap.xml
